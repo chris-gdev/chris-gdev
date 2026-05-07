@@ -24,7 +24,7 @@ Desenvolvedor Full Stack | Suporte TI/Infra | Estudante de Ciências da Computa�
 
 | Projeto | Descrição | Tech |
 |--------|-----------|------|
-| [Eletro Link Manutenções](https://github.com/chris-gdev/Eletrolink) | Site institucional com painel admin para empresa de elétrica | React, TypeScript, Supabase |
+| [Eletro Link Manutenções](https://github.com/chris-gdev/eletrolinkV2) | Site institucional com painel admin para empresa de elétrica | React, TypeScript, Supabase |
 | [Portfólio Freelance](https://github.com/chris-gdev/Christian-portfolio) | Portfólio pessoal com projetos demo | React, Vite, Tailwind |
 | [Site Restaurante](https://github.com/chris-gdev/site-restaurante) | Site demo para restaurante | JavaScript |
 
